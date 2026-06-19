@@ -39,6 +39,22 @@ permalink: /faq/
 
 ---
 
+## 모바일
+
+### 모바일 앱이 있나요?
+
+iOS와 Android 앱이 **곧 출시**됩니다. 같은 vault를 iCloud Drive로 동기화하므로, 데스크탑에서 쓰던 노트를 모바일에서 그대로 이어서 볼 수 있어요. 출시 소식은 [다운로드 페이지](/download)에서 확인하세요.
+
+### 데스크탑과 어떻게 동기화되나요?
+
+vault 폴더를 **iCloud Drive**에 두면 됩니다. 모든 노트는 평범한 `.md` 파일이라 Apple의 iCloud를 통해 기기 간에 오가고, OV의 서버를 거치지 않습니다. 데스크탑 설정에서 "vault를 iCloud로 이동"을 한 번 해두면 자동으로 맞춰져요.
+
+### 모바일에서도 AI를 쓸 수 있나요?
+
+네. OpenAI 키를 넣으면 데스크탑과 똑같이 Copilot을 쓸 수 있고, iPhone에서는 **온디바이스 Apple Intelligence**로 키 없이도 오프라인 요약·할 일 제안이 가능합니다.
+
+---
+
 ## Vault & 데이터
 
 ### 노트는 어디에 저장되나요?
@@ -105,7 +121,7 @@ OS 키체인(macOS Keychain / Windows DPAPI / Linux libsecret)에 암호화되�
 
 ### Copilot이 vault 파일을 수정해요?
 
-직접 수정하지 않습니다. AI는 "이렇게 바꾸자"라는 *제안*만 만들고, 당신이 diff를 확인 후 직접 **Approve**를 눌러야 적용됩니다. 13개 도구 중 6개가 *propose* 도구(create/edit/rename/delete) — 모두 승인 게이트가 있어요.
+직접 수정하지 않습니다. AI는 "이렇게 바꾸자"라는 *제안*만 만들고, 당신이 diff를 확인 후 직접 **Approve**를 눌러야 적용됩니다. 15개 도구 중 6개가 *propose* 도구(create/edit/rename/delete) — 모두 승인 게이트가 있어요.
 
 ### Copilot에 무엇을 보내나요?
 
